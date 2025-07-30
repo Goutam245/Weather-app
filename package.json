@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-  "dev": "cross-env NODE_OPTIONS=--openssl-legacy-provider next dev",
-  "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider next build",
-  "start": "cross-env NODE_OPTIONS=--openssl-legacy-provider next start"
-},
+    "dev": "node init && cross-env NODE_OPTIONS=--openssl-legacy-provider next dev",
+    "build": "node init && cross-env NODE_OPTIONS=--openssl-legacy-provider next build",
+    "start": "node init && cross-env NODE_OPTIONS=--openssl-legacy-provider next start"
+  },
   "dependencies": {
     "next": "11.0.1",
     "react": "17.0.2",
